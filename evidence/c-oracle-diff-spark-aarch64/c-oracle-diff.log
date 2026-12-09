@@ -1,0 +1,16 @@
+=== Spark AArch64 C-Oracle Differential Tests (CPU-only) ===
+Linux spark-b87b 7.0.0-1019-nvidia #19~24.04.2-Ubuntu SMP PREEMPT_DYNAMIC Sun Sep  6 18:35:11 UTC 2 aarch64 aarch64 aarch64 GNU/Linux
+Command: CUDAPP_DIR=/home/drakestapleton/git/CUDApp.git sh scripts/test-c-oracle-diff.sh
+=== 1. Byte-for-byte source parity vs CUDApp@a53e4a39fb0746ae2b7fe00868d34b01294c8078 ===
+PASS source parity: src/bw_enc_sm121.om and src/cubin_elf.om match CUDApp@a53e4a39fb0746ae2b7fe00868d34b01294c8078 byte-for-byte
+=== 2. Encoder C-oracle differential suite (make test-om-encoder) ===
+PASS: hosted golden-word fixtures through the .om encoder (0 failing checks)
+encoder diff: .om and C byte-identical on 145 golden instructions and 14 fixture programs
+red check: one flipped bit aborts the encoder diff, as it must
+=== 3. Cubin packer C-oracle differential suite (make test-om-cubin) ===
+test_gpu_artifact_export: 47 checks, 0 failed
+native_artifact_manifest: 70 checks, 0 failed
+cubin sweep: 854 calls, each packed by cubin_elf.om and the C writer and compared; OK 740 ARG 12 TEXT 8 PARAMS 53 CBANK 35 GPR 2 SHARED 4 MEM 0; 111037984 image bytes
+cubin diff: .om and C packers identical (code, bytes, message) on 869 calls (15 from the artifact tests, 854 from the sweep; 750 images)
+red check: one flipped image bit aborts the cubin diff, as it must
+PASS ALL C-ORACLE DIFFERENTIAL TESTS

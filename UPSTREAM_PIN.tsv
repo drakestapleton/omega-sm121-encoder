@@ -1,0 +1,6 @@
+# Pinned upstream provenance for extracted pure-Omega SM121 encoder & cubin packer
+repo	commit	path	sha256
+CUDApp	a53e4a39fb0746ae2b7fe00868d34b01294c8078	om/encoder/bw_enc_sm121.om	25f447ea7925714ccf3e5b4bae642be7626f522cf06253e1e3f86858c1c8ff16
+CUDApp	a53e4a39fb0746ae2b7fe00868d34b01294c8078	om/cubin/cubin_elf.om	608b4ec697b5e0a307347062271f8b1679f4f7b151b5e47a3effb14ce181d1ac
+omega-mv	dbc6fed8c3c2a1b4351cf13c1a67652427fd5a5e	gpu/nvidia/om/encoder/bw_enc_sm121.om	25f447ea7925714ccf3e5b4bae642be7626f522cf06253e1e3f86858c1c8ff16
+omega-mv	dbc6fed8c3c2a1b4351cf13c1a67652427fd5a5e	gpu/nvidia/om/cubin/cubin_elf.om	608b4ec697b5e0a307347062271f8b1679f4f7b151b5e47a3effb14ce181d1ac

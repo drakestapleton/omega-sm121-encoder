@@ -1,0 +1,14 @@
+=== Spark AArch64 Environment (CPU-only) ===
+Linux spark-b87b 7.0.0-1019-nvidia #19~24.04.2-Ubuntu SMP PREEMPT_DYNAMIC Sun Sep  6 18:35:11 UTC 2 aarch64 aarch64 aarch64 GNU/Linux
+=== 1. Standalone Pure-Omega Encoder + Cubin Suite (omc: /home/drakestapleton/canon/omega-mv/seed/out/omc) ===
+PASS sm121 standalone: encoder + guards + negative controls + cubin_elf (sm_121 & sm_86)
+=== 2. Mutant Red Checks (3 Encoder + 3 Cubin Packer) ===
+PASS mutant caught: enc-dst-shift-16-to-17
+PASS mutant caught: enc-hmma-bf16-flag-zero
+PASS mutant caught: enc-nop-ctl-plus-1
+PASS mutant caught: cubin-em-cuda-190-to-191
+PASS mutant caught: cubin-pbase-896-to-897
+PASS mutant caught: cubin-tkinfo-sm121-disabled
+=== 3. ISA Table Regeneration Check (ops 0..79 + NOP 255) ===
+PASS isa-table: docs/sm121-forms.txt matches byte-for-byte (4535 records)
+PASS ALL STANDALONE CHECKS
