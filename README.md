@@ -1,8 +1,5 @@
 # omega-sm121-encoder
-
-> **PROMOTION STATUS: STAGED FOR LEGAL REVIEW — DO NOT PROMOTE PUBLICLY UNTIL COUNSEL SIGNS OFF.**
-> See [`LEGAL.md`](LEGAL.md) and [`LEGAL_REVIEW_BRIEF.md`](LEGAL_REVIEW_BRIEF.md) before publishing, announcing, or recommending this repository externally.
-
+> 
 A standalone, documented extraction of the **NVIDIA Blackwell `sm_121` (GB10) instruction encoder** (`bw_enc_sm121.om`, 679 lines) and **ELF64 cubin packer** (`cubin_elf.om`, 609 lines), plus machine-readable bitfield tables (`docs/sm121-forms.txt`), pure-Omega standalone tests with mutant red checks, and a byte-identical differential test harness against the retained C oracles in `CUDApp`.
 
 This repository contains **zero `.c` or `.h` files**. Both core units are extracted unmodified (byte-for-byte SHA-256 match) from [`CUDApp@a53e4a39`](UPSTREAM_PIN.tsv) and [`omega-mv@dbc6fed8`](UPSTREAM_PIN.tsv) under `Apache-2.0 WITH LLVM-exception`.
