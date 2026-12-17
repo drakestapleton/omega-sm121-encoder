@@ -69,4 +69,3 @@ See [`evidence/c-oracle-diff-spark-aarch64/receipt.md`](evidence/c-oracle-diff-s
 ## License & Legal Review
 
 - Code is licensed under **Apache-2.0 WITH LLVM-exception** ([`LICENSE`](LICENSE), [`NOTICE`](NOTICE)).
-- **Legal review gate:** Do not promote externally until [`LEGAL_REVIEW_BRIEF.md`](LEGAL_REVIEW_BRIEF.md) is reviewed by counsel.
