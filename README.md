@@ -68,4 +68,4 @@ See [`evidence/c-oracle-diff-spark-aarch64/receipt.md`](evidence/c-oracle-diff-s
 
 ## License & Legal Review
 
-- Code is licensed under **Apache-2.0 WITH LLVM-exception** ([`LICENSE`](LICENSE), [`NOTICE`](NOTICE)).
+- Code is licensed under the **MIT License** ([`LICENSE`](LICENSE), [`NOTICE`](NOTICE)).

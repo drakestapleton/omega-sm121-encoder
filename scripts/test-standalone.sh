@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # Pure-Omega standalone verification for src/bw_enc_sm121.om and src/cubin_elf.om (zero C compiler needed).
 set -eu
 

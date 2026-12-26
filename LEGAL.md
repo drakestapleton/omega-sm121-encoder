@@ -21,6 +21,6 @@ No NVIDIA source code is copied here. The instruction encodings and container fi
 
 ## License
 
-`Apache-2.0 WITH LLVM-exception` — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
+The first-party software and accompanying documentation use the [MIT License](LICENSE). The two units copied at the revisions in [UPSTREAM_PIN.tsv](UPSTREAM_PIN.tsv) retain their original notices. See [NOTICE](NOTICE).
 
 NVIDIA, CUDA, Blackwell, and DGX Spark are trademarks of NVIDIA Corporation. This project is not affiliated with, sponsored by, or endorsed by NVIDIA.

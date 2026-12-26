@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # Differential verification of src/bw_enc_sm121.om and src/cubin_elf.om against
 # the retained C oracles in pinned CUDApp@a53e4a39fb0746ae2b7fe00868d34b01294c8078.
 # CPU-only host check (does not open or touch the GB10 GPU).
