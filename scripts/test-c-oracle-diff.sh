@@ -9,7 +9,7 @@ ROOT=$(CDPATH= cd -- "$(dirname "$0")/.." && pwd)
 cd "$ROOT"
 
 PINNED_CUDAPP_COMMIT="a53e4a39fb0746ae2b7fe00868d34b01294c8078"
-CUDAPP_URL="${CUDAPP_REPO_URL:-https://interplane.io/drakestapleton/CUDApp.git}"
+CUDAPP_URL="${CUDAPP_REPO_URL:-https://github.com/drakestapleton/CUDApp.git}"
 CUDAPP_SRC="${CUDAPP_DIR:-}"
 
 WORK=$(mktemp -d)

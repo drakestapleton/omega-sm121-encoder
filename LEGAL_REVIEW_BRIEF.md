@@ -41,4 +41,4 @@
 ## 3. Hold Status
 
 - **Local repository created and verified (host CPU standalone + C-oracle differential `HOST_VERIFIED`; physical GB10 silicon in this repo `NOT_RUN`):** `/Users/drakestapleton/workspace/omega-sm121-encoder`
-- **Public push / Interplane catalog / GitHub mirror / community announcement:** **HELD (`NOT_PUBLISHED`)** pending counsel review sign-off.
+- **Public push / Forge catalog / GitHub mirror / community announcement:** **HELD (`NOT_PUBLISHED`)** pending counsel review sign-off.
